@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "VaultX Password Manager",
+    "slug": "vaultx-password-manager",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": ["ios", "android", "web"],
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.vaultx.passwordmanager"
+    },
+    "android": {
+      "package": "com.vaultx.passwordmanager"
+    },
+    "scheme": "vaultx",
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "expo-local-authentication",
+      "expo-sqlite",
+      "expo-asset",
+      "expo-font"
+    ]
+  }
+}
